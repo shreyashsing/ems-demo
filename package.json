@@ -1,0 +1,17 @@
+{
+  "name": "test_repo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Base HTML/CSS/JS + Node starter with validation checks",
+  "scripts": {
+    "start:backend": "node \"backend/server.js\"",
+    "validate": "node scripts/validate-base.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.5.0",
+    "nodemon": "^3.1.14"
+  }
+}
